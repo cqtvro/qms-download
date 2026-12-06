@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29 22:12:33",
+  "updated_at": "2026-12-05 13:28:04",
   "repo": "cqtvro/qms-download",
   "release_page": "https://github.com/cqtvro/qms-download/releases/latest",
   "pro": {
-    "version": "v7.2.10-PRO",
-    "clean_version": "7.2.10",
+    "version": "v7.2.11-PRO",
+    "clean_version": "7.2.11",
     "min_base_version": "7.1.0",
-    "changelog": "v7.2.10: 支持 7.1.0+ 轻量级热升级包 (约10MB) 与 GitHub 官方源一键在线 OTA；修复 QQ音乐/网易云 DLNA 投流兼容、Mac mini RT Wi-Fi 驱动、RAM 内存预读防卡顿与大容量硬盘挂载自愈。",
+    "changelog": "v7.2.11: 支持 7.1.0+ 轻量级热升级包 (约10MB) 与 GitHub 官方源一键在线 OTA；修复 QQ音乐/网易云 DLNA 投流兼容、Mac mini RT Wi-Fi 驱动、RAM 内存预读防卡顿与大容量硬盘挂载自愈。",
     "lite": {
-      "filename": "QMS-Upgrade-v7.2.10-Lite-PRO.qpkg",
-      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.2.10/QMS-Upgrade-v7.2.10-Lite-PRO.qpkg",
-      "sha256": "2e41d8e93a49d65582eab1d5f66abf67247c2e751f8c853c0bd30e674b1265f8",
-      "size_bytes": 6706035,
-      "size_mb": 6.4
+      "filename": "QMS-Upgrade-v7.2.11-Lite-PRO.qpkg",
+      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.2.11/QMS-Upgrade-v7.2.11-Lite-PRO.qpkg",
+      "sha256": "b1fcc049cf1f30c1fb5b3536d5fd3629a7bbf60d9cda0f066d258affd0dcbc19",
+      "size_bytes": 7235069,
+      "size_mb": 6.9
     }
   },
   "rt": {
-    "version": "v7.2.10-RT",
-    "clean_version": "7.2.10",
+    "version": "v7.2.11-RT",
+    "clean_version": "7.2.11",
     "min_base_version": "7.1.0",
-    "changelog": "v7.2.10: 支持 7.1.0+ 轻量级热升级包 (约10MB) 与 GitHub 官方源一键在线 OTA；修复 QQ音乐/网易云 DLNA 投流兼容、Mac mini RT Wi-Fi 驱动、RAM 内存预读防卡顿与大容量硬盘挂载自愈。",
+    "changelog": "v7.2.11: 支持 7.1.0+ 轻量级热升级包 (约10MB) 与 GitHub 官方源一键在线 OTA；修复 QQ音乐/网易云 DLNA 投流兼容、Mac mini RT Wi-Fi 驱动、RAM 内存预读防卡顿与大容量硬盘挂载自愈。",
     "lite": {
-      "filename": "QMS-Upgrade-v7.2.10-Lite-RT.qpkg",
-      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.2.10/QMS-Upgrade-v7.2.10-Lite-RT.qpkg",
-      "sha256": "5d220bead6ece0e9281317fc306323d2bf7e56b1f88d1f926edc7a39851c2ed7",
-      "size_bytes": 9528822,
-      "size_mb": 9.09
+      "filename": "QMS-Upgrade-v7.2.11-Lite-RT.qpkg",
+      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.2.11/QMS-Upgrade-v7.2.11-Lite-RT.qpkg",
+      "sha256": "8340aa858a9331040804736c3a7892ce9da2569efdb49342bb2f47e56184e9e8",
+      "size_bytes": 10060855,
+      "size_mb": 9.59
     }
   }
 }
