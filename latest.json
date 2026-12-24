@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19 22:36:30",
+  "updated_at": "2026-12-24 12:10:00",
   "repo": "cqtvro/qms-download",
   "release_page": "https://github.com/cqtvro/qms-download/releases/latest",
   "pro": {
-    "version": "v7.3.4-PRO",
-    "clean_version": "7.3.4",
+    "version": "v7.3.5-PRO",
+    "clean_version": "7.3.5",
     "min_base_version": "7.1.0",
-    "changelog": "v7.3.4: 支持 7.1.0+ 轻量级热升级包 (约10MB) 与 GitHub 官方源一键在线 OTA；修复 QQ音乐/网易云 DLNA 投流兼容、Mac mini RT Wi-Fi 驱动、RAM 内存预读防卡顿与大容量硬盘挂载自愈。",
+    "changelog": "v7.3.5: 新增免密配网热点(Captive Portal)、有线优先路由(metric 100 vs 300)、清理重建曲库与恢复出厂双档重置、纯 .mqa 扫描直通、双端右上角电源按钮、底栏全局进度条、网易云默认超清母带及离线 license.lic 导入；全量前端模块化懒加载；修复 ALSA S24_3LE/S24_LE 位深协商防爆音、DSD512 切歌欠载、多声道标准下混、外置硬盘换盘残留旧目录、华为等定制 SMB 扫 0 首、专辑误标群星、待机幽灵曲目、旧主板 Missing OS 及无网开机死堵。",
     "lite": {
-      "filename": "QMS-Upgrade-v7.3.4-Lite-PRO.qpkg",
-      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.3.4/QMS-Upgrade-v7.3.4-Lite-PRO.qpkg",
-      "sha256": "e1515cc9d9f3cace390ee46947649e254b8612883749aa6a21f0513e9957a02e",
-      "size_bytes": 7396905,
-      "size_mb": 7.05
+      "filename": "QMS-Upgrade-v7.3.5-Lite-PRO.qpkg",
+      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.3.5/QMS-Upgrade-v7.3.5-Lite-PRO.qpkg",
+      "sha256": "6898b283ff404bc5b5986afab9ea39455b3e65c13a0cead43652a3905a655cff",
+      "size_bytes": 8316663,
+      "size_mb": 7.93
     }
   },
   "rt": {
-    "version": "v7.3.4-RT",
-    "clean_version": "7.3.4",
+    "version": "v7.3.5-RT",
+    "clean_version": "7.3.5",
     "min_base_version": "7.1.0",
-    "changelog": "v7.3.4: 支持 7.1.0+ 轻量级热升级包 (约10MB) 与 GitHub 官方源一键在线 OTA；修复 QQ音乐/网易云 DLNA 投流兼容、Mac mini RT Wi-Fi 驱动、RAM 内存预读防卡顿与大容量硬盘挂载自愈。",
+    "changelog": "v7.3.5: 新增免密配网热点(Captive Portal)、有线优先路由(metric 100 vs 300)、清理重建曲库与恢复出厂双档重置、纯 .mqa 扫描直通、双端右上角电源按钮、底栏全局进度条、网易云默认超清母带及离线 license.lic 导入；全量前端模块化懒加载；修复 ALSA S24_3LE/S24_LE 位深协商防爆音、DSD512 切歌欠载、多声道标准下混、外置硬盘换盘残留旧目录、华为等定制 SMB 扫 0 首、专辑误标群星、待机幽灵曲目、旧主板 Missing OS 及无网开机死堵。",
     "lite": {
-      "filename": "QMS-Upgrade-v7.3.4-Lite-RT.qpkg",
-      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.3.4/QMS-Upgrade-v7.3.4-Lite-RT.qpkg",
-      "sha256": "6846016887f49d127cd1df4c6729dff085a1553375e25825f9afd61dbeee420c",
-      "size_bytes": 10219766,
-      "size_mb": 9.75
+      "filename": "QMS-Upgrade-v7.3.5-Lite-RT.qpkg",
+      "url": "https://github.com/cqtvro/qms-download/releases/download/v7.3.5/QMS-Upgrade-v7.3.5-Lite-RT.qpkg",
+      "sha256": "b45b6f3868f4092d4cb27057efbceb9d7bca056b32cddb4efee7dada65aa9818",
+      "size_bytes": 11139306,
+      "size_mb": 10.62
     }
   }
 }
